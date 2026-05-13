@@ -1,0 +1,21 @@
+{
+    "name": "bima/project-lomba",
+    "description": "API dengan JWT auntentikasi",
+    "type": "project",
+    "require": {
+        "firebase/php-jwt": "^7.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Bima\\ProjectLomba\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "bimbimm25",
+            "email": "bimajeprak2509@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
